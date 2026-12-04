@@ -1,6 +1,4 @@
-# RaspredelenieReestra
-
-## Elleptic Curve Digital Signature Node
+# ECDSA Node
 
 В этом проекте представлен пример того, как клиент взаимодействует с сервером при совершении транзакции между двумя адресами. 
 Серверная часть состоит из одного узла, вопросы достижения консенсуса не рассматриваются.  
@@ -12,8 +10,8 @@
 Клонируйте репозиторий на свою машину и перейдите в папку проекта. 
 
 ```bash
-git clone https://github.com/labintsev/ecdsa-node.git
-cd ecdsa-node
+git clone https://github.com/Log1k3xgod/RaspredelenieReestra.git
+cd RaspredelenieReestra/ecdsa-node
 ```
 
 ### Client
