@@ -1,0 +1,34 @@
+# Dependencies
+**/node_modules/
+
+# Build output
+**/dist/
+**/dist-ssr/
+**/build/
+**/coverage/
+
+# Caches and temporary files
+**/.cache/
+**/.vite/
+**/tmp/
+**/temp/
+*.tmp
+*.temp
+
+# Logs
+**/logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Local environment files and private test keys
+.env
+.env.*
+!.env.example
+client/private/keys.txt
+
+# OS and editor files
+.DS_Store
+.idea/
+.vscode/
