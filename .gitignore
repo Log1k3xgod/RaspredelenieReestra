@@ -12,6 +12,7 @@
 **/.vite/
 **/tmp/
 **/temp/
+multichain-dapp/report/screens/
 *.tmp
 *.temp
 
