@@ -1,7 +1,7 @@
 import { parseGwei, getAddress } from "viem";
 import { test, expect, account, publicClient } from "./wallet";
 
-const SHOTS = "../report/screens";
+const SHOTS = "test-results/screens";
 const NFT = "0xae2a37b60b7af7fcca8167df617f82a34f22719c";
 const NFT_OWNER_1 = "0x318b96BC87893C5aF0E639af86da13b83B519253";
 const RECIPIENT = getAddress(process.env.TEST_RECIPIENT!);
